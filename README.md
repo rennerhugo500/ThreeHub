@@ -2,7 +2,7 @@
 
 Interface gráfica para Windows que reúne, em um só lugar, ferramentas de **vídeo**, **PDF** e **imagem**. Por trás, ela usa programas consagrados (FFmpeg, Ghostscript, ImageMagick, 7-Zip, img2pdf e fpdf2), mas você não precisa digitar nenhum comando: escolhe a ferramenta na barra lateral, indica os arquivos (ou arrasta do Explorer) e clica em **Executar**.
 
-![Tela principal do ThreeHub](docs/screenshot.png)
+![Tela principal do ThreeHub](screenshot.png)
 
 ## Sumário
 
@@ -33,7 +33,7 @@ Outros recursos:
 
 ## Instalação
 
-1. Baixe o arquivo `ThreeHub-win.zip` na página de [Releases](https://github.com/rennerhugo500/ThreeHub).
+1. Baixe o arquivo `ThreeHub-win.zip` na página de [Releases](https://github.com/rennerhugo500/ThreeHub/releases/latest).
 2. Extraia o `.zip` em qualquer pasta (evite deixar dentro de pastas protegidas, como `C:\Program Files`).
 3. Instale os [programas auxiliares](#programas-auxiliares) de que for precisar.
 4. Abra o `ThreeHub.exe`.
